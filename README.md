@@ -219,13 +219,9 @@ Une analyse plus complète pourrait intégrer :
 ```text
 .
 ├── README.md
-├── notebooks/
-│   └── Motasem_notebook_11_2024.ipynb
-├── presentation/
-│   └── Motasem_presentation_11_2024.pptx
-├── pyproject.toml
-└── data/
-    └── README.md
+├── Motasem_notebook_11_2024.ipynb
+├── Motasem_presentation_11_2024.pptx
+└── pyproject.toml
 ```
 
 ---
